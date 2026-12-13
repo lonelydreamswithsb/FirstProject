@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ШинаМастер — магазин шин для любого авто</title>
+    <meta name="description" content="Шины для легковых авто, внедорожников, грузовых и мотоциклов. Доставка и шиномонтаж.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__inner">
+            <a href="#" class="logo">Шина<span>Мастер</span></a>
+            <nav class="nav">
+                <a href="#catalog">Каталог</a>
+                <a href="#types">Типы авто</a>
+                <a href="#why">Преимущества</a>
+                <a href="#contacts">Контакты</a>
+            </nav>
+            <a href="#contacts" class="btn btn--small header__call">Заказать звонок</a>
+            <button class="icon-btn" id="cartBtn" aria-label="Корзина">🛒<span class="cart-count" id="cartCount">0</span></button>
+            <button class="icon-btn burger" id="burger" aria-label="Меню" aria-expanded="false">☰</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero__inner">
+                <div class="hero__text">
+                    <span class="badge">Скидки до 25% на зимнюю резину</span>
+                    <h1>Шины для&nbsp;любого автомобиля</h1>
+                    <p>Более 5&nbsp;000 моделей в наличии. Бесплатная доставка по городу и шиномонтаж в день покупки.</p>
+                    <div class="hero__actions">
+                        <a href="#catalog" class="btn">Смотреть каталог</a>
+                        <a href="#types" class="btn btn--ghost">Подобрать по авто</a>
+                    </div>
+                    <ul class="stats">
+                        <li><strong>12 лет</strong><span>на рынке</span></li>
+                        <li><strong>40+</strong><span>брендов</span></li>
+                        <li><strong>98%</strong><span>довольных клиентов</span></li>
+                    </ul>
+                </div>
+                <div class="hero__art" aria-hidden="true">
+                    <div class="tire"><div class="tire__rim"></div></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="types">
+            <div class="container">
+                <h2 class="section__title">Шины для вашего транспорта</h2>
+                <div class="types">
+                    <a href="#catalog" class="type"><span class="type__icon">🚗</span><h3>Легковые</h3><p>от 3 200 ₽</p></a>
+                    <a href="#catalog" class="type"><span class="type__icon">🚙</span><h3>Внедорожники</h3><p>от 6 400 ₽</p></a>
+                    <a href="#catalog" class="type"><span class="type__icon">🚐</span><h3>Микроавтобусы</h3><p>от 5 100 ₽</p></a>
+                    <a href="#catalog" class="type"><span class="type__icon">🚚</span><h3>Грузовые</h3><p>от 14 900 ₽</p></a>
+                    <a href="#catalog" class="type"><span class="type__icon">🏍️</span><h3>Мотоциклы</h3><p>от 2 700 ₽</p></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section--alt" id="catalog">
+            <div class="container">
+                <h2 class="section__title">Популярные модели</h2>
+                <div class="products">
+                    <article class="card">
+                        <span class="card__tag">Лето</span>
+                        <div class="card__img">🛞</div>
+                        <h3>Nordway Comfort 205/55 R16</h3>
+                        <p class="card__meta">Легковые · Тихий, экономичный</p>
+                        <div class="card__bottom"><div class="price">3 890 ₽ <s>4 500 ₽</s></div><a href="#contacts" class="btn btn--small">В корзину</a></div>
+                    </article>
+                    <article class="card">
+                        <span class="card__tag card__tag--cold">Зима</span>
+                        <div class="card__img">🛞</div>
+                        <h3>FrostKing Ice 225/45 R17</h3>
+                        <p class="card__meta">Легковые · Шипованные</p>
+                        <div class="card__bottom"><div class="price">5 650 ₽ <s>6 900 ₽</s></div><a href="#contacts" class="btn btn--small">В корзину</a></div>
+                    </article>
+                    <article class="card">
+                        <span class="card__tag card__tag--all">Всесезонные</span>
+                        <div class="card__img">🛞</div>
+                        <h3>TerraGrip A/T 265/65 R17</h3>
+                        <p class="card__meta">Внедорожники · Для бездорожья</p>
+                        <div class="card__bottom"><div class="price">9 200 ₽ <s>10 800 ₽</s></div><a href="#contacts" class="btn btn--small">В корзину</a></div>
+                    </article>
+                    <article class="card">
+                        <span class="card__tag">Лето</span>
+                        <div class="card__img">🛞</div>
+                        <h3>CargoMax 215/75 R16C</h3>
+                        <p class="card__meta">Микроавтобусы · Усиленный каркас</p>
+                        <div class="card__bottom"><div class="price">6 300 ₽</div><a href="#contacts" class="btn btn--small">В корзину</a></div>
+                    </article>
+                    <article class="card">
+                        <span class="card__tag card__tag--all">Всесезонные</span>
+                        <div class="card__img">🛞</div>
+                        <h3>HeavyRoad 315/80 R22.5</h3>
+                        <p class="card__meta">Грузовые · Ресурс 120 000 км</p>
+                        <div class="card__bottom"><div class="price">21 400 ₽</div><a href="#contacts" class="btn btn--small">В корзину</a></div>
+                    </article>
+                    <article class="card">
+                        <span class="card__tag">Лето</span>
+                        <div class="card__img">🛞</div>
+                        <h3>SpeedRider Sport 180/55 R17</h3>
+                        <p class="card__meta">Мотоциклы · Отличное сцепление</p>
+                        <div class="card__bottom"><div class="price">7 450 ₽ <s>8 200 ₽</s></div><a href="#contacts" class="btn btn--small">В корзину</a></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="why">
+            <div class="container">
+                <h2 class="section__title">Почему выбирают нас</h2>
+                <div class="features">
+                    <div class="feature"><span>🚚</span><h3>Бесплатная доставка</h3><p>Привезём заказ от 8 000 ₽ в день обращения.</p></div>
+                    <div class="feature"><span>🔧</span><h3>Шиномонтаж</h3><p>Современное оборудование и опытные мастера.</p></div>
+                    <div class="feature"><span>🛡️</span><h3>Гарантия 2 года</h3><p>Официальная гарантия производителя на все шины.</p></div>
+                    <div class="feature"><span>💳</span><h3>Рассрочка 0%</h3><p>Покупайте сейчас, платите частями до 12 месяцев.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta" id="contacts">
+            <div class="container cta__inner">
+                <div>
+                    <h2>Не знаете, какие шины выбрать?</h2>
+                    <p>Оставьте номер — перезвоним за 5 минут и подберём шины под ваш автомобиль.</p>
+                    <p><strong>Или звоните сами: <a href="tel:+79185281235">+7 (918) 528-12-35</a></strong></p>
+                </div>
+                <form class="form" action="#" onsubmit="return false">
+                    <input type="tel" placeholder="+7 (___) ___-__-__" aria-label="Телефон" required>
+                    <button type="submit" class="btn">Перезвоните мне</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__inner">
+            <span>© 2026 ШинаМастер</span>
+            <span>г. Москва, ул. Автозаводская, 12 · <a href="tel:+79185281235">+7 (918) 528-12-35</a></span>
+        </div>
+    </footer>
+    <div class="overlay" id="overlay"></div>
+
+    <aside class="drawer" id="cartDrawer" aria-label="Корзина" aria-hidden="true">
+        <div class="drawer__head"><h3>Корзина</h3><button class="icon-btn" data-close aria-label="Закрыть">✕</button></div>
+        <ul class="cart-list" id="cartList"></ul>
+        <div class="drawer__foot">
+            <div class="cart-total">Итого: <strong id="cartTotal">0 ₽</strong></div>
+            <button class="btn" id="checkoutBtn">Оформить заказ</button>
+        </div>
+    </aside>
+
+    <div class="modal" id="modal" role="dialog" aria-modal="true" aria-hidden="true">
+        <div class="modal__box">
+            <button class="icon-btn modal__close" data-close aria-label="Закрыть">✕</button>
+            <h3 id="modalTitle"></h3>
+            <p id="modalText"></p>
+            <button class="btn" data-close>Понятно</button>
+        </div>
+    </div>
+
+    <div class="toast" id="toast" role="status"></div>
+    <button class="to-top" id="toTop" aria-label="Наверх">↑</button>
+
+    <script src="style.js"></script>
+</body>
+</html>
